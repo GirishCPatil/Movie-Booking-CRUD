@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Booking App</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Movie Booking</h1>
+    <p style="text-align: center;">Total Booked: 0</p>
+<div style="text-align: center;" >
+<label for="findSlot">Find Slot: </label>
+<input type="text" id="findSlot" placeholder="Search for movie slots...">
+</div>
+<br><br>
+<label for="username">User Name: </label>
+<input type="text" id="username" placeholder="Enter your name">
+&nbsp; &nbsp;&nbsp;&nbsp;<label for="seatNo">Seat Number: </label>
+<input type="text" id="seatNo" placeholder="Enter seat number">
+&nbsp;&nbsp;
+<button id="bookBtn">Book Now</button>
+<ul id="ticketList"></ul>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="./index.js"></script>
+</body>
+</html>
